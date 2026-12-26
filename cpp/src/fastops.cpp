@@ -8,7 +8,7 @@ extern "C" int fastops_api_version() {
     return 1;
 }
 
-extern "C" int standardize_feature(
+extern "C" int standardize_features(
     const float* input,
     float* output,
     int rows,

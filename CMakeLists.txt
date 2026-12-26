@@ -15,7 +15,7 @@ target_include_directories(fastops
 
 target_link_libraries(fastops
     PRIVATE
-        Eigen::Eigen
+        Eigen3::Eigen
 )
 
 target_compile_features(fastops PRIVATE cxx_std_17)

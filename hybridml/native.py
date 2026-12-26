@@ -7,7 +7,7 @@ import numpy as np
 from numpy.ctypeslib import ndpointer
 
 ROOT = Path(__file__).resolve().parents[1]
-LIBRARY_PATH = ROOT / "build" / "fastops.so"
+LIBRARY_PATH = ROOT / "build" / "libfastops.so"
 
 
 class NativeError(RuntimeError):
