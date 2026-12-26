@@ -8,8 +8,9 @@ extern "C" int fastops_api_version() {
     return 1;
 }
 
-extern "C" int standardize_features(
-    const float* input,
+extern "C" int standardize_features /* native diagnostics */(
+
+   const float* input,
     float* output,
     int rows,
     int cols,
@@ -21,7 +22,8 @@ extern "C" int standardize_features(
     if (
         rows <= 0 ||
         cols <= 0 ||
-        epsilon <= 0.0F
+        epsilon <= 0.0F ||
+        !std::isfinite(epsilon)
     ) {
         return 2;
     }
